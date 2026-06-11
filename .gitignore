@@ -1,0 +1,6 @@
+tests/
+Server/node_modules/
+Server/dist/
+Server/.env
+
+tests/
